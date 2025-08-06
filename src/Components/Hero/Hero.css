@@ -1,0 +1,47 @@
+.hero{
+background-color:#F2CEDA;
+}
+.hero-container{
+display: flex;
+align-items: center ;
+}
+.hero-box{
+width:900px;
+}
+.hero-img{
+width:500px;
+height:500px;
+}
+.hero-name{
+font-family: "Roboto";
+font-weight: 500;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 10%;
+margin-bottom:10px;
+}
+.hero-name-h1{
+font-family:" Fredoka One";
+font-weight: 400;
+font-size: 57.33px;
+line-height: 121%;
+letter-spacing: 0%;
+margin-bottom:10px;
+}
+.hero-text{
+font-family: "Hind Madurai";
+font-weight: 400;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 0%;
+opacity:80%;
+margin-bottom:30px;
+}
+.hero-link{
+padding:10px 20px;
+background-color:#D23166;
+color: #fff;
+}
+.hero-span{
+color: #D23166;
+}

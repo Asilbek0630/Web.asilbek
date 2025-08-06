@@ -1,0 +1,193 @@
+.widget-section {
+  padding: 20px  20px;
+  background-color:#F8EDF0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.widget-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-bottom:-60px;
+}
+
+.widget-phone-mockup {
+  position: relative;
+  width: 300px;
+  height: 600px;
+  background-color: #fce7e9;
+  border: 10px solid #ebe1e1;
+  border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  overflow: hidden;
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+
+}
+
+.phone-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.phone-menu, .phone-cart {
+  width: 20px;
+  height: 20px;
+  background-color: #ccc;
+}
+
+.phone-content {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.phone-ice-cream-img {
+  width: 150px;
+  height: auto;
+  margin: 0 auto 20px;
+  animation: float 2s ease-in-out infinite;
+}
+
+.phone-stars {
+  color: #fcc434;
+  margin-bottom: 10px;
+}
+
+.phone-product-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.phone-subtitle {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.phone-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.phone-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background-color: #e96395;
+}
+
+.phone-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e96395;
+}
+
+.phone-add-to-bag {
+  width: 100%;
+  padding: 12px;
+  background-color: #e96395;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.widget-text-content {
+  flex: 1;
+  max-width: 500px;
+  margin-left:100px;
+}
+
+.widget-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.widget-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.widget-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.widget-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.step-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.widget-app-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.widget-app-buttons img {
+  height: 50px;
+}
+
+@media (max-width: 900px) {
+  .widget-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .widget-text-content {
+    max-width: 100%;
+  }
+  
+  .widget-app-buttons {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,84 @@
+.subtitle {
+  background-color: #fce7e9; 
+  margin-top:100px;
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.subtitle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px; 
+}
+
+.subtitle-box {
+  flex: 1;
+  max-width: 500px;
+}
+
+.subtitle-name-h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.subtitle-text {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.subtitle-link {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #e96395; 
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.subtitle-link:hover {
+  background-color: #d15684; 
+}
+.subtitle-img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.15));
+}
+@media (max-width: 900px) {
+  .subtitle-container {
+    flex-direction: column; 
+    text-align: center;
+  }
+  
+  .subtitle-box {
+    margin-bottom: 40px;
+  }
+  
+  .subtitle-img {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 600px) {
+  .subtitle-name-h1 {
+    font-size: 2.5rem;
+  }
+  
+  .subtitle-text {
+    font-size: 0.9rem;
+  }
+}

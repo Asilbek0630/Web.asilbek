@@ -1,0 +1,160 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 0;
+  font-family: Arial, sans-serif;
+  align-items: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo-box {
+  margin-bottom: 20px;
+}
+
+.footer-logo {
+  max-width: 100px;
+  height: auto;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #aaa;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-follow {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.social-icons img:hover {
+  opacity: 1;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin-top:100px;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+  
+}
+
+.footer-links a:hover {
+  color: #e96395;
+}
+
+.newsletter-column {
+  max-width: 350px;
+  margin-top: 100px;
+}
+
+.newsletter-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.newsletter-form {
+  display: flex;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 10px 15px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  outline: none;
+}
+
+.newsletter-input::placeholder {
+  color: #777;
+}
+
+.newsletter-button {
+  padding: 10px 20px;
+  background-color: #e96395;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-button:hover {
+  background-color: #d15684;
+}
+
+.payment-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.payment-icons img {
+  height: 25px;
+}
+
+@media (max-width: 768px) {
+  .footer-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-column {
+    min-width: 100%;
+    margin-bottom: 30px;
+  }
+  
+  .footer-logo-box, .footer-follow, .social-icons {
+    justify-content: center;
+  }
+  
+  .newsletter-form {
+    max-width: 100%;
+  }
+}

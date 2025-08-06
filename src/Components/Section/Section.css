@@ -1,0 +1,41 @@
+.section-container {
+  margin-top:100px;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px; 
+  flex-wrap: wrap;  
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  flex: 1 1 200px; 
+  max-width: 250px;
+}
+
+.card img {
+  width: 60px; 
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.card h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
